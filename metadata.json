@@ -1,0 +1,5 @@
+{
+  "name": "Doomscroller.io",
+  "description": "A platform that accesses your social media pages (Instagram, YouTube, X, TikTok) and allows for unlimited Doomscrolling of the users feeds amongst the selected channels.",
+  "requestFramePermissions": []
+}
